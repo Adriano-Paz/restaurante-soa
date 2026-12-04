@@ -1,4 +1,4 @@
-package br.edu.restaurantes.aplicacao;
+package br.edu.soa.restaurante.aplicacao;
 
 public class falha  extends RuntimeException{
 	
