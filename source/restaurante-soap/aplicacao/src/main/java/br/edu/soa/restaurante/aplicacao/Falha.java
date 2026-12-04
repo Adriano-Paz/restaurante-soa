@@ -1,6 +1,6 @@
 package br.edu.soa.restaurante.aplicacao;
 
-public class falha  extends RuntimeException{
+public class Falha  extends RuntimeException{
 	
 	public enum Tipo {
 	    VALIDACAO,
@@ -13,7 +13,7 @@ public class falha  extends RuntimeException{
 	private final String codigo;
 	private final Tipo tipo;
 	
-	public falha(String codigo,Tipo tipo, String mensagem) {
+	public Falha(String codigo,Tipo tipo, String mensagem) {
 		
 		super(mensagem);
 		
@@ -29,11 +29,11 @@ public class falha  extends RuntimeException{
     	    return tipo;
     }
     
-    public static falha invalido(String mensagem) {
-    	    return new falha("ENTRADA_INVALIDA", Tipo.VALIDACAO, mensagem);
+    public static Falha invalido(String mensagem) {
+    	    return new Falha("ENTRADA_INVALIDA", Tipo.VALIDACAO, mensagem);
     }
     
-    public static falha conflito(String codigo, String mensagem) {
-    	   return new falha(codigo, Tipo.CONFLITO, mensagem);
+    public static Falha conflito(String codigo, String mensagem) {
+    	   return new Falha(codigo, Tipo.CONFLITO, mensagem);
     }
 }
